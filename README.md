@@ -102,7 +102,7 @@ Enter your choice:
 
 CS2 Topic	                                    Application
 Functions and Arguments                     	Functions for adding, editing, deleting, and calculating workout statistics
-Iterative Control Structures	                Loops for displaying workout records and calculating totals
-Arrays	                                      Storing multiple workout records
-Programming Libraries	                        Using libraries for graphs and data processing
+Iterative Control Structures	                    Loops for displaying workout records and calculating totals
+Arrays	                                        Storing multiple workout records
+Programming Libraries	                    Using libraries for graphs and data processing
 JSON	                                        Saving workout records even after the application closes
